@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 100%;
+            padding: 20px;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        /* Styles for screens smaller than 600px (Mobile) */
+        @media (max-width: 600px) {
+            .container {
+                background-color: lightcoral;
+            }
+            h1 {
+                font-size: 20px;
+            }
+        }
+
+        /* Styles for screens between 601px and 900px (Tablet) */
+        @media (min-width: 601px) and (max-width: 900px) {
+            .container {
+                background-color: lightgreen;
+            }
+            h1 {
+                font-size: 30px;
+            }
+        }
+
+        /* Styles for screens larger than 900px (Desktop) */
+        @media (min-width: 901px) {
+            .container {
+                background-color: lightblue;
+            }
+            h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Responsive Design with Media Queries</h1>
+        <p>Resize the browser window to see the effect!</p>
+    </div>
+</body>
+</html>

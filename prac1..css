@@ -1,0 +1,81 @@
+/* #id
+{
+    background-color: blue;
+}
+#l
+{
+    color: brown;
+}
+.heading{
+    color: red;
+}
+button{
+    background-color: green;
+}
+h1{
+    text-align: center;
+    font-family: 'Courier New';
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: red;   
+} */
+
+/* Set font family of the content in the document to "Times New Romann" */
+
+/* #lavish{
+    font-family:'Courier New'
+}
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+} */
+/*  usinng for portfolio website */
+
+/* h2{
+    text-align: center;
+    font-family: 'Courier New';
+    text-transform: uppercase;
+    color: blue;
+}
+h1{
+    text-align: start;
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h3{
+    font-size: 10px;
+    
+
+} */
+
+
+
+/*  practice set three  */
+*{
+    margin: 0;
+    padding: 0;
+    color: blanchedalmond;
+    text-decoration: none;
+}
+
+#navbar{
+    height: 50px;
+    background-color: #0f1111;
+    
+    
+}
+button{
+    background-color: #f08804;
+}
+#logo{
+    color: #f08804;
+    font-size: 25px;
+}
+a{
+    margin-right: 250px;
+}
+input{
+    color: black;
+}

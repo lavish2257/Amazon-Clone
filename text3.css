@@ -1,0 +1,151 @@
+.one{
+    width: 300px;
+    height: 300px;
+    /* border-radius: 180px; */
+    background-color: blue;
+    transition-property: all;
+    transition-duration: 2s;
+    /* transition-timing-function: steps(5); */
+    /* transition-timing-function: ease-in; */
+    /* transition-delay: 2s; */
+
+    /* transition shorthand  */
+    /* prperty name|Duration|timing-function|delay */
+    /* transition: all  2s     ease-in     1s; */
+    /* transform: rotate(90deg); */
+    position: absolute;
+    top: 200px;
+    left: 200px;
+   
+   /* animation-name: coloranimator;
+   animation-duration: 2s;
+   animation-delay: 1s;
+   animation-iteration-count: infinite;
+   animation-direction:reverse; */
+ /* animation-timing-function: ease-in; */
+
+   /*  all animation property shorthad
+       animation:myName 2s liner 3s infinite normal */
+
+  animation: coloranimator 3s linear 1s infinite normal;
+
+
+    /* transform: scaleZ( 4 ); */
+    /* rotate:y 90deg */
+     /* rotate:y 90deg */
+
+      /* rotate:z 45deg; */
+/* transform a scale  */
+      /* transform: scale(1,2); */
+      /* transform: scaleX(2); */
+     
+     
+     
+
+    
+}
+/* @media only screen and (min-width: 600px) {
+    .one{
+        background-color: red;
+    }
+  } 
+ @media(max-width:700px)
+ {
+    .one{
+        background-color: aqua;
+    }
+ } */
+/*   
+@keyframes coloranimator
+{
+    from{left: 0px;
+         background-color: blue;
+         font-size: small;
+        }
+    to{left: 200px; 
+       background-color: yellow; 
+       font-size: 80px;
+      }   
+} */
+/*  ye condition bhi apply hoti hai isme  percentage  */
+/* @keyframes coloranimator
+{
+    0%{left: 0px;
+         background-color: blue;
+         font-size: small;
+      }
+    50%
+     {
+        background-color: green;
+        font-size: medium;
+     }
+    100%{left: 200px; 
+       background-color: yellow; 
+       font-size: 80px;
+      }    
+}*/
+
+
+ .one:hover{
+    background-color: aquamarine;
+    font-size: 50px;
+    /* transform: scaleY(3);  */
+     /* rotate: x 45deg; */
+    /* color: white; */
+    /* transform: translate(100px);
+    transform: translate(200px,  80px); */
+    /* transform: skew(30deg); */
+   
+ }
+ .one:active{
+    background-color: green;
+ }
+
+ /*  css transform 
+ used to apply transformation to an element
+ * rotate
+ syntax
+ transform : rotate(45deg);
+ rotateX: 45deg;
+ rotateY: 45deg;
+ rotateZ: 45deg */
+
+ /* ccss transform 
+ scale
+ transform: scale(2)
+ transform: scale(0.5) 
+ transform: scale(1,2)
+
+ transform: scaleX(0.5)
+ transform: scaleY(0.5)
+  */
+
+  /* translate 
+  transform translate(20px);
+  transform tanslate(20px,50px)
+  
+  transform: translateX(20px)
+  transform : translateY(20px)*/
+
+  /*  CSS Transform 
+  skew sabhi chijo ko italic bnata hai
+   transform:skew(30deg);  */
+
+  /* CSS Animation 
+  to animate css element 
+  @ketframe myName{
+  from{font-size:20px}
+  to{font-size:40px} */
+
+  /* Animation property 
+  1. animation name
+  2. animation duration
+  3.animation timing function
+  4. animation delay
+  5.animation iterationn count
+  6.animation direction : normal,alterate,reverse,alternate reverse */
+ 
+  
+
+  
+

@@ -1,0 +1,383 @@
+ /* universal selector  
+
+ *{
+    color: red;
+} */
+ 
+
+
+/* after changing a h1 tag to all changing a color format  */
+/* h1{
+    color:rgb(255, 0, 220)
+}
+h2{
+
+    color:rgb(255, 145, 0);
+}
+body{
+    background-color: lightblue;
+}
+button
+{
+    color: black;
+    background-color: rgb(120,50,36);
+}
+h3{
+    color: #ff0046;
+}
+/*  universal selector  */
+
+/* *{
+    color: red;
+} */
+
+/* 
+button{
+    color: brown;
+} */ /*
+
+/* this is a name to edit a color in unique id */
+/* #headingone{
+    color:crimson;
+}
+
+
+#headingtwo{
+    color: chocolate;
+}
+
+
+#headingthree
+{
+    color:black;
+}
+
+
+.myclass{
+    color:yellow ;
+}
+
+
+
+p{
+    text-align: center;
+    text-decoration:underline;
+    text-decoration: line-through;
+    text-decoration: overline;
+    /* we have using a textalign start ko right side end ko left side kahenge or right or left ko bhi use kr sakte hai */
+/*
+a
+{
+    text-decoration: none   ;
+} 
+/* h1{
+    text-align: center;
+    text-decoration: line-through;
+  text-decoration:  blue wavy underline;
+*/
+
+ /* #h1
+ {
+    font-weight: 400;
+ }
+ #h2
+ {
+    font-weight: 600;
+ }
+ h3
+ {
+    font-weight: 900;
+    font-style: italic;
+ } */
+
+ /* #head{
+    text-align: center;
+    border-width: 3px;
+    background-color: aquamarine;
+    border-style: dashed;
+    width: 200px;
+    height: 50px;
+    border-color: black;
+    
+ } */
+ /* p1{
+    font-family: Arial;
+ }
+p2{
+    font-family:'Lucida Sans';
+}
+    #one{
+        font-size: 100px;
+    }
+    #two{
+        font-family: monospace;
+        height: 25px;
+        text-transform: uppercase;
+        font-size: 25px;
+        width: 250px;
+        height: 50px;
+        border: 2px blue dashed;
+    }
+    #three
+    {
+        font-size: 50px;
+    }
+    #four{
+        line-height: 20px;
+        text-transform:uppercase;
+        /* small bhi ho sakta hai and none krte he sabb hat jayegha */
+        
+    /* } */
+    /* div{ */
+        /* background-color: black;
+        color: beige; */
+        /* height: 200px; */
+        /* border-width: 5px;
+
+        border-style: solid;
+        border-style: double;
+        border-color: red;
+        text-align: center;
+        width: 200px;
+        height: 30px;
+        background-color: brown;
+        color: white;
+        
+
+        /* shorthand border */
+        /* border: 5px dotted green;
+    /* } */ 
+    /* div{
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+            border: 2px solid  brown;
+            /*  new property using border redius */
+            /* border-radius: 5px; */
+            /*  new property padding */
+            /* padding-left: 20px;
+            padding-right: 20px;
+            padding-top: 50px;
+            padding-bottom: 25px; */
+            /*  shorthand all four side using padding  */
+
+            /* padding: 50px; */
+            /* padding: 1px 2px 3px 4px; */
+
+            /* new property margin is using  */
+            /* margin-top: 25px;
+            margin-bottom: 25px; */
+            /* shorthand margin */
+
+            /*  yee all ke liye hai margin: 50px; */
+            /* yee seprate ke liye hai*/
+             /* margin: 1px 2px 3px 4px ;   */
+    /* }  */
+
+/* div{ */
+    
+/* #one{
+    background-color:rgba(0, 0, 255, 0.7);
+     margin: 25px;
+     padding: 25px;
+     width: 100px;
+     height: 100px;
+     /* display: inline; */
+     /* display: inline-block; */
+/*   new property visiblity ko hide krta hai uska place ko reserve rakhta hai */
+     /* visibility: hidden; */
+/* }
+#two{
+    background-color:rgba(0, 255, 0, 0.8);
+    margin: 25px;
+    padding: 25px;
+    width: 100px;
+    height: 100px;
+     */
+    /* inline block ellement ko free krta hai */
+    /* display: inline; */
+    /* inline block element  block krta hai */
+     /* display: inline-block;  */
+    /* new property display none */
+    /* display: none; */
+/* }
+#three{
+    background-color: rgba(255, 0, 0,0.8);
+    margin: 25px;
+    padding: 25px;
+    width: 100px;
+    height: 100px;
+    display: inline; */
+    /* display: inline-block; */ 
+
+    /* new property    are here 
+    1. percentage
+    2.  em
+    3. rem
+    4.vh= viewportheight
+    5.vw= viewportwidth
+
+
+ */
+        /* #box1
+    {
+        width: 200px;
+        height: 100px;
+        background-color: green;
+        font-size: 10px;
+    
+        #box2
+        {
+            width: 30%;
+            height: 40px;
+            background-color: yellow;
+            font-size: 2em;
+            /* 2em means two times of font size of parent's font */
+            /* margin-left: 10%;
+        }
+        #box3{
+            width: 20%;
+            height: 40px;
+            background-color: blue;
+            font-size: 1em;
+            margin-right: 10%;
+            width: 5rem;
+        }
+    } 
+    } */
+/* *{
+    background-image: url(image/background.jpg);
+    background-size: cover;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+   
+}
+
+
+#box1
+{
+    position: static;
+    background-image: url(image/project\ image/f.jpg);
+    background-size: cover;
+
+}
+#box2
+{ */
+    /* position:relative; */
+    /* top: 0;
+    right: 10px;
+    bottom: 500px; 
+   /
+    /* position: absolute;  */
+
+    /* position: sticky; */
+
+    /* top: 10% */
+    /* right: 8%; */
+    
+    /* background-color: red;
+    background-image: url(image/project\ image/shah-rukh-khan-pic.jpg);
+    background-size: cover;
+
+}
+#box4
+   {
+    background-color:pink; */
+
+    /* position: fixed; */
+    /* top: 500;  */
+    /* right: 10%; */
+    /* bottom: 10px; */
+    /* } */
+
+
+
+
+
+
+    /*  this a neew topic is a flexbox */
+
+    /* flexbox direction
+    1. flex direction row(default) 
+    2. flex direction row-reverse
+    3. flex dorection column
+    4. flex direction column reverse*/
+body{
+    text-align: center;
+}
+    div{
+        width: 50px;
+        height: 200px;
+        display: inline-block;
+        border: 2px solid black;
+        
+    }
+    #container{
+        width: 600px;
+        height: 300px;
+        display: flex;
+        /* flex-direction: row; */
+        /* flex-direction: row-reverse; */
+         /* flex-direction: column;  */
+         /* flex-direction: column-reverse; */
+         
+         /* flex properties */
+          /* justify-content:alignment along the main axis
+                              flex-start;/flex end/centre/ space -evenly */
+        
+         justify-content:center;
+         
+         flex-direction:row;
+            /* flexwrap:   nowrap /wrap /wrap-reverse */
+           /* flex-wrap: wrap;  */
+           /* align-items: alignment along the cross axis. */
+         align-items:flex-start;
+         /* align-content: alignment of the between & aroundd the content */
+         align-content: flex-start;
+
+        /* flex properties
+        for flex item
+        1. align-self: alignment of individual the along the cross axis.
+        2. flex-grow: how much a flex item will grow relative to the rest of the flex items if spacee is available
+        3. flex-shrink: how much a flex items will shrink relative ti the rest of the space is available */
+
+    }
+    #id1{
+        background-color: yellow;
+        height:  75px;
+        /* align-self: flex-end; */
+        /* flex-grow: 10;  */
+        
+    }
+    #id2{
+        background-color: aqua;
+       height:  200px;
+       /* flex-shrink:0.5; */
+       /* flex-shrink: 3; */
+    }
+    #id3{
+        background-color: green;
+        height: 75px;
+    }
+    #id4{
+        background-color: pink;
+        height: 50px;
+       
+    }
+    #id5{
+        background-color: blueviolet;
+        height: 175px;
+        
+        
+    }
+div{
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+}
+ 

@@ -1,0 +1,175 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+     color: blanchedalmond;  
+    text-decoration: none;
+    
+}
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+    
+}
+button{
+    background-color: #f08804;
+}
+  #logo{
+    color: #f08804;
+    font-size: 25px;
+       }
+    a{
+    margin-right: 250px;
+    text-decoration: none;
+    }
+    input{
+    color: black;
+    }
+.content{
+    height: 100px;
+    width: 100px;
+    border: #0f1111 2px solid;
+    display: inline-block;
+    opacity: 0.7;
+   
+}
+#contentBox{
+    height: 605px;
+}
+
+footer{
+
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+} */
+
+
+
+/*  excercise 5 is continue.... */
+/* 
+div{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:larger;
+}
+
+#id2
+{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    font-family: 'Courier New';
+    color: wheat;
+    background-image: url(natureimg.jpg);
+    background-size: cover;
+    border: 2px solid black;
+    position: absolute;
+    left: 90%;
+    position: fixed;
+    top: 50px;
+    
+}
+
+
+ /* practice set 6 is continue */
+/* 
+ .navbar
+ {
+    display: flex;
+    background-color: aquamarine;
+    justify-content: center;
+    justify-content: space-evenly;
+    
+    
+   
+    
+ }
+ a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: black;
+    
+ }
+ li{
+    list-style-type: none;
+    display: inline;
+
+   
+ }
+ .outer{
+    height: 400px;
+    width: 400px;
+    background-color:green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+ }
+ .inner{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    
+    
+ }
+
+ #r1{
+    display: flex;
+   
+    background-color: red;
+    align-items: center;
+    justify-content: center;
+    
+ } */
+
+ /* practice set 7 is continue */
+ /* .two{
+    width: 100px;
+    height: 100px;
+    background-color:black;
+ }
+ /* question 1 */
+ /* @media(max-width:300px)
+ {
+    .two{
+        background-color: green;
+    }
+
+ }
+ @media(min-width:300px) and (max-width:400px)
+ {
+   .two{
+    background-color: green;
+   }
+ }
+ @media(min-width:400px) and (max-width:600px)
+ {
+    .two{
+        background-color: red;
+    }
+ }
+ @media(min-width:700px)
+ {
+    .two{background-color: blue;}
+ }  */
+/* 
+practice set  8 is to be continue....
+ */
+.ani{
+   width: 50px;
+   height: 50px;
+   border-radius: 50%;
+   border: 5px solid green;
+   border-top: 5px solid yellow;
+   animation: spin 1s steps(8) 0s infinite normal;
+  
+   
+}
+@keyframes spin
+{
+   from{
+      transform: rotate(0deg);
+       }
+   to{
+      transform: rotate(360deg);
+   }
+}
